@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: pink;
+    text-align: center;
+    text-shadow: 0cqb 0cqb 5px #d6336c;
+    padding: 15px;
+}
+
+nav {
+    margin-top: 10px;
+    text-decoration: underline;
+    color: aqua;
+    text-shadow: 0cqb 0cqb 5px #d6336c;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Flex Container */
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 30px;
+    font-style: italic;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Cards */
+.card {
+    width: 200px;
+    text-align: center;
+    margin: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #d6336c;
+}
+
+.card p {
+    color: gray;
+}
+
+/* Footer */
+footer {
+    background-color: pink;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
